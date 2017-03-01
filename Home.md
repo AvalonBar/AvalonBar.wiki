@@ -1,6 +1,6 @@
 # Welcome to the AvalonBar Wiki
 
-
+Current Version: **Milestone Athens RC3 _(dev)_**
 
 ### What is AvalonBar?
 AvalonBar is an open-source tile-based sidebar that is aimed to re-implement the features of the Longhorn Sidebar and add addtional enhancements and features. The UI uses WPF, and C# as its programming language. It is a fork of LongBar from CodePlex. This project is licensed under the Microsoft Public License (MS-PL).
